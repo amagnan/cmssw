@@ -41,8 +41,8 @@ namespace {
     int32_t nFine = (ddd->getParameter())->nCellsFine_;
     int32_t nCoarse = (ddd->getParameter())->nCellsCoarse_;
     double GROffset = (ddd->getParameter())->guardRingOffset_;
-    double MBCut = (ddd->getParameter())->mouseBite_;
-    double sizeOffset = ddd->sensorSizeOffset(boolreco);     
+    double MBCut = 0.5834;//(ddd->getParameter())->mouseBite_;
+    double sizeOffset = 0.0435;//ddd->sensorSizeOffset(boolreco);     
     /*std::cout << "---Initialising cell offset parameters: "
 	      << " waferSize " << waferSize
 	      << " nFine " << nFine
